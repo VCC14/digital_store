@@ -56,7 +56,8 @@ footer{text-align:center;padding:25px;color:#94a3b8}
 <div class="icon">📄</div>
 <h3>قوالب السيرة الذاتية CV</h3>
 <p>قوالب عربية وإنجليزية قابلة للتعديل.</p>
-<button onclick="order('قوالب CV')">اطلب المنتج</button>
+  <p>السعر: $3 فقط</p>
+<button onclick="order('قوالب CV - $3')">شراء الآن</button>
 </div>
 
 <div class="card" id="powerpoint">
