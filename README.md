@@ -106,7 +106,10 @@ footer{text-align:center;padding:25px;color:#94a3b8}
 
 <script>
 function order(product){
-alert("طلبك: "+product+"\nالمنتج قيد التجهيز. يرجى التواصل مع إدارة المتجر لتأكيد الطلب.");
+  const phone = "967781065082";
+  const message = "مرحباً، أريد طلب المنتج: " + product;
+  const url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+  window.open(url, "_blank");
 }
 </script>
 </body>
